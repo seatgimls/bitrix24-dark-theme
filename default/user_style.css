@@ -3977,7 +3977,7 @@
 
 /* Smile-only replies render the quote outside the message bubble. */
 :root .bx-im-message-base__content-main:has(> .bx-im-message-base__body .bx-im-message-smile__container) > .bx-im-message-quote.--reply {
-    --bx-im-message-quote__color: var(--text-primary);
+    --bx-im-message-quote__color: var(--text-secondary);
 }
 
 /* Reply attachment captions use light-theme tokens independently of quote text. */
